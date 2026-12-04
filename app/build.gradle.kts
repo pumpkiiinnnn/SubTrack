@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.subtrack"
+    namespace = "com.pumpkiiinnnn.subtrack"
     compileSdk {
         version = release(37) {
             minorApiLevel = 1
@@ -12,7 +12,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.subtrack"
+        applicationId = "com.pumpkiiinnnn.subtrack"
         minSdk = 26
         targetSdk = 36
         versionCode = 1
