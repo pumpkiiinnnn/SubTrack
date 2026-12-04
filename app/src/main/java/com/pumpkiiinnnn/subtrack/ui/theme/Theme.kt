@@ -1,4 +1,4 @@
-package com.example.pumpkiiinnnn.ui.theme
+package com.pumpkiiinnnn.subtrack.ui.theme
 
 
 import androidx.compose.material3.MaterialTheme
